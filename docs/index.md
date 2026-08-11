@@ -7,7 +7,7 @@ layout: home
 
 # Search Engine Index Test
 
-このサイトは、GitHub Pages 上で公開したページが Google や Bing にどのようにクロール・インデックスされるかを確認するために作成したテストサイトです。
+このサイトは、GitHub Pages 上で 独自ドメイン付きで公開したページが Google や Bing にどのようにクロール・インデックスされるかを確認するために作成したテストサイトです。
 
 掲載されている情報には技術的な価値はなく、検索エンジンの動作確認のみを目的としています。
 
@@ -17,4 +17,4 @@ layout: home
 
 - [Jekyllについて](page1/)
 - [GitHub Pagesについて](page2)
-- [88VAのSASIディスクイメージについて](page3/sasi_image.md)
+- [SASIディスクイメージについて](page3/sasi_image.md)
