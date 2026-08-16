@@ -1,20 +1,19 @@
 ---
-# Feel free to add content and custom Front Matter to this file.
-# To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-
 layout: home
+title: Computer Technology Notes
+description: コンピュータ技術に関する短い解説を掲載したサンプルサイトです。
 ---
 
-# Search Engine Index Test
+# Computer Technology Notes
 
-このサイトは、GitHub Pages 上で 独自ドメイン付きで公開したページが Google や Bing にどのようにクロール・インデックスされるかを確認するために作成したテストサイトです。
+このサイトでは、コンピュータや周辺機器で使われてきた技術について、短い解説を掲載しています。
 
-掲載されている情報には技術的な価値はなく、検索エンジンの動作確認のみを目的としています。
+記憶媒体、通信方式、映像表示など、それぞれ異なる分野を取り上げています。
 
-各ページは独立した内容となっており、通常の HTML リンクで相互に接続されています。
+各ページは通常のHTMLページとして公開され、トップページからリンクをたどって閲覧できます。
 
 ## ページ一覧
 
-- [Jekyllについて](page1/)
-- [GitHub Pagesについて](page2)
-- [SASIディスクイメージについて](page3/sasi_image.md)
+- [フロッピーディスクについて](page1/)
+- [シリアル通信について](page2)
+- [CRTディスプレイについて](page3/crt_display.md)
